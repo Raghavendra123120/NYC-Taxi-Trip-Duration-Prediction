@@ -1,0 +1,6 @@
+NYC TAXI TRIP DURATION PREDICTION REPORT
+----------------------------------------
+Prediction Date: 2026-12-10 16:20:41.748814
+Vendor ID: 1
+Passenger Count: 1
+Predicted Duration: 8.91 minutes

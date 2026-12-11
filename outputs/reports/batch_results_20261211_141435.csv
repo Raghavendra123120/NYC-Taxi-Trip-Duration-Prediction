@@ -1,0 +1,4 @@
+vendor_id,pickup_datetime,passenger_count,pickup_longitude,pickup_latitude,dropoff_longitude,dropoff_latitude,store_and_fwd_flag,predicted_duration_min
+1,2016-03-15 10:00:00,1,-73.9855,40.758,-73.9851,40.7484,N,8.91
+2,2016-03-15 12:30:00,2,-73.99,40.75,-73.98,40.74,N,9.28
+1,2016-03-15 15:45:00,1,-73.97,40.76,-73.95,40.75,Y,12.66

@@ -1,0 +1,16 @@
+[
+    {
+        "model": "Decision Tree",
+        "MAE_seconds": 173.865,
+        "RMSE_seconds": 237.681,
+        "R2": 0.6491,
+        "RMSLE": 0.3745
+    },
+    {
+        "model": "Ridge Regression",
+        "MAE_seconds": 268.295,
+        "RMSE_seconds": 544.116,
+        "R2": -0.839,
+        "RMSLE": 0.499
+    }
+]

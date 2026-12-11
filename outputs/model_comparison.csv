@@ -1,0 +1,3 @@
+model,MAE_seconds,RMSE_seconds,R2,RMSLE
+Decision Tree,173.865,237.681,0.6491,0.3745
+Ridge Regression,268.295,544.116,-0.839,0.499

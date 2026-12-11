@@ -1,0 +1,2 @@
+model,test_samples,MAE_seconds,RMSE_seconds,R2
+Decision Tree,40000,173.86458467346262,237.6811053922134,0.6490994707400362

@@ -1,0 +1,7 @@
+model,metric,mean,std
+Decision Tree,R2,0.6417,0.0011
+Decision Tree,RMSE_seconds,240.8873,0.3786
+Decision Tree,MAE_seconds,176.6183,0.2589
+Ridge Regression,R2,-1.0965,0.0739
+Ridge Regression,RMSE_seconds,582.644,10.7834
+Ridge Regression,MAE_seconds,271.4733,0.8369

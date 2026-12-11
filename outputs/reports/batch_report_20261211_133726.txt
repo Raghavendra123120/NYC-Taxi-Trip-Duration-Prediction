@@ -1,0 +1,5 @@
+NYC TAXI BATCH PREDICTION REPORT
+--------------------------------
+Generated: 2026-12-11 13:37:26.291065
+Total trips predicted: 3
+Average predicted duration: 10.28 minutes
